@@ -1,0 +1,50 @@
+type: edu
+files:
+  - name: task.py
+    visible: true
+    placeholders:
+      - offset: 37
+        length: 2
+        placeholder_text: "# TODO"
+        dependency:
+          lesson: SemesterGradeCalculator
+          task: CalculateExam
+          file: task.py
+          placeholder: 1
+        is_visible: false
+      - offset: 40
+        length: 12
+        placeholder_text: "# TODO"
+        dependency:
+          lesson: SemesterGradeCalculator
+          task: CalculateExam
+          file: task.py
+          placeholder: 2
+        is_visible: false
+      - offset: 70
+        length: 12
+        placeholder_text: "# TODO"
+        dependency:
+          lesson: SemesterGradeCalculator
+          task: CalculateExam
+          file: task.py
+          placeholder: 3
+        is_visible: false
+      - offset: 117
+        length: 47
+        placeholder_text: "# TODO"
+        dependency:
+          lesson: SemesterGradeCalculator
+          task: CalculateExam
+          file: task.py
+          placeholder: 4
+        is_visible: false
+  - name: __init__.py
+    visible: false
+    propagatable: false
+  - name: tests/test_task.py
+    visible: false
+    propagatable: false
+  - name: tests/__init__.py
+    visible: false
+    propagatable: false
